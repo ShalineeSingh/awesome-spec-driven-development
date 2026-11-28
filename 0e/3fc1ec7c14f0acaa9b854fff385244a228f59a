@@ -1,0 +1,19 @@
+README.md
+  s_56d46ef8e2128e::t_474d96f48ec6c3 75-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0e3fc1ec7c14f0acaa9b854fff385244a228f59a",
+  "prompts": {},
+  "sessions": {
+    "s_56d46ef8e2128e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1c15e280-1ce5-4acd-999f-d0bee92d1eb7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Shalinee Singh <shalinee@orgsignals.com>"
+    }
+  }
+}
